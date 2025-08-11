@@ -1,0 +1,14 @@
+{
+  "type": "service_account",
+  "project_id": "the-sandooq",
+  "private_key_id": "a2baef4c1e1b67881ec93a35d3a87c90e57c6f04",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDM39Xp6yEDuQsp\n1y08PXkNJslGWMjdREXLh7x3u5MCz4PEBGGvOdJO/z6eCspcDAYnrsPH1IA27kgo\nkpcdPPbL++hKaNoquWtgaW+duqXBvped6WqjQBRKlAylee87G7kXDupJXoNRXZpi\nwExRwVq4hY7SYSD+uAZEWWwxC9hkecW4/7iTRdjjhsg14oSvyVBQhPESuUVqmsQ+\nki9DLZE1HmrsrbY84V0fL1HPL9uL8HvAyVBZOLfVvhw0GxgehiK5BDbBtkIsALs6\nAeyRG3IyrPfgsAh1Thlr8VwkKwURewhP6iEDovz0P53nszY5Hp1Bxk8R28CC1exI\nrdd/fB19AgMBAAECggEAQ+LXqw8yfV1Piam3X4KvHeCASUMaK9d3mR19Id+Rsxi3\n/LfG9p0eRvbk9NF2hFGnqHaMgSa05X7HgkowsIuG68ipDB76S7XtEqFdTtKOIkjZ\nTIYPw9Bz6NJt7lcdImTpS+6xS2Z59PgjNB2sLFr5iLMYxDVTDZRE31kSNJ5MMd5g\nDi9pWUQQ0ao2gQ51nLmPRV/6piEV/zm7aRXOrc+FMCo59WYFE4YBV1KfSxFTUXHG\n4v3WbGXReHGJg9jX1LIXgOPXwy4nuobHnbXr6IE+OOOksLg0ylZviYrxrd0fjr2/\nAHdLEAypQC2LBK8erRJspIhBBIes8kvEl5FsYJUksQKBgQDpGS98iAxh963GPYnv\nhbfRaBE9VSrP26zwKjRNiW5bQjXMAEHY71fKCPOK1nea/eWGBzAcAc4uiocdLF4x\nLfGPCHIhumxE63LsK5xNyuAF9lN4Pt/wzAmhEyo59QWMa3q66YzEd4z0Mk6TAVIc\ngNqtBTsxQTt5HKI/IA0tRO4RPwKBgQDhAMTIFXC0Y9G+dDVr3eyS9gqMS3JOgtBH\nYqzqN8ObnfGaKlXEYyUULefDytTYvGHog0SwACGFBfUBIsbO648y8P2uJks6ZzDX\nuhEx9ghqv7L6gvalkLWSI++Z2hgoNHxYLA4Z1PFJKQjpfQ8PS+RiRIB9DqAqzPE/\n0OWm85HmQwKBgD8HcWCyBO8kotd84mRi+u5jvm2gLuBfnSafst7Yb3+7qoJL+4Im\nTc2yl/ANx++gAcU5AlhAYLkS+i/4REv2CWBMv1fBae9E3yFfNXePiP3zumREVBdv\nhJcKcJuVVne+xEPwTQD+9p09USPM8qAEc5zfUj8iTWuVQ4XgK8/22IzPAoGAZ+Hk\n+MP9XyvfAOHCcGTr/wYd5JxI0DrRUsQaNaE9bLHFhHobUyq7Sc/P+7PABbkkMye4\nJNJKp5IShk26IHrdiJV/alI/1V0jTdaYbcq8JB0R01t36QUg77Irw4rQMG/bIRJm\nCEMqi66ocLTOqS9O6JfcAuEnzdsFX4NhJG28ZOUCgYBjt8B2nVwXH3vEFMg+7j/4\nL4z9eVClpY9S0g7gL2f8uQ/KwBgm4MH/cFOfs0HqefAco5h80aquxkGlnRrWaI1x\nFksmUEJe4LzNH79FwmidJ1/M/ewo8OUK7RNK8OL+MRR0suPp2AWH05fgLLKYTMIO\nF1xZ3vW5uZy5v4YG6/V1GQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@the-sandooq.iam.gserviceaccount.com",
+  "client_id": "102140872367709584700",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40the-sandooq.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
+

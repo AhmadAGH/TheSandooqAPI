@@ -1,0 +1,6 @@
+@TheSandooqAPI_HostAddress = http://localhost:5096
+
+GET {{TheSandooqAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

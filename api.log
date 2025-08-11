@@ -1,0 +1,38 @@
+nohup: ignoring input
+Using launch settings from /home/ubuntu/TheSandooqAPI/Properties/launchSettings.json...
+Building...
+/home/ubuntu/TheSandooqAPI/Services/TransactionService.cs(455,49): warning CS8604: Possible null reference argument for parameter 'userId' in 'double Sandooq.GetAvailableBalance(string userId = "")'. [/home/ubuntu/TheSandooqAPI/TheSandooqAPI.csproj]
+/home/ubuntu/TheSandooqAPI/Services/FirebaseAuthService.cs(46,42): warning CS8601: Possible null reference assignment. [/home/ubuntu/TheSandooqAPI/TheSandooqAPI.csproj]
+/home/ubuntu/TheSandooqAPI/Services/FirebaseAuthService.cs(57,55): warning CS8604: Possible null reference argument for parameter 'email' in 'Task<ApplicationUser> FirebaseAuthService.CreateUserAsync(string firebaseUid, string email, string fullName)'. [/home/ubuntu/TheSandooqAPI/TheSandooqAPI.csproj]
+/home/ubuntu/TheSandooqAPI/Services/FirebaseAuthService.cs(57,62): warning CS8604: Possible null reference argument for parameter 'fullName' in 'Task<ApplicationUser> FirebaseAuthService.CreateUserAsync(string firebaseUid, string email, string fullName)'. [/home/ubuntu/TheSandooqAPI/TheSandooqAPI.csproj]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://0.0.0.0:5000
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/ubuntu/TheSandooqAPI
+fail: TheSandooqAPI.Services.FirebaseAuthService[0]
+      Firebase token verification failed
+      FirebaseAdmin.Auth.FirebaseAuthException: Incorrect number of segments in ID token.
+         at FirebaseAdmin.Auth.Jwt.FirebaseTokenVerifier.VerifyTokenAsync(String token, CancellationToken cancellationToken)
+         at FirebaseAdmin.Auth.AbstractFirebaseAuth.VerifyIdTokenAsync(String idToken, Boolean checkRevoked, CancellationToken cancellationToken)
+         at FirebaseAdmin.Auth.AbstractFirebaseAuth.VerifyIdTokenAsync(String idToken, CancellationToken cancellationToken)
+         at FirebaseAdmin.Auth.AbstractFirebaseAuth.VerifyIdTokenAsync(String idToken)
+         at TheSandooqAPI.Services.FirebaseAuthService.VerifyIdTokenAsync(String idToken) in /home/ubuntu/TheSandooqAPI/Services/FirebaseAuthService.cs:line 23
+warn: TheSandooqAPI.Controllers.AuthController[0]
+      Invalid Firebase token provided
+      System.UnauthorizedAccessException: Invalid Firebase token
+       ---> FirebaseAdmin.Auth.FirebaseAuthException: Incorrect number of segments in ID token.
+         at FirebaseAdmin.Auth.Jwt.FirebaseTokenVerifier.VerifyTokenAsync(String token, CancellationToken cancellationToken)
+         at FirebaseAdmin.Auth.AbstractFirebaseAuth.VerifyIdTokenAsync(String idToken, Boolean checkRevoked, CancellationToken cancellationToken)
+         at FirebaseAdmin.Auth.AbstractFirebaseAuth.VerifyIdTokenAsync(String idToken, CancellationToken cancellationToken)
+         at FirebaseAdmin.Auth.AbstractFirebaseAuth.VerifyIdTokenAsync(String idToken)
+         at TheSandooqAPI.Services.FirebaseAuthService.VerifyIdTokenAsync(String idToken) in /home/ubuntu/TheSandooqAPI/Services/FirebaseAuthService.cs:line 23
+         --- End of inner exception stack trace ---
+         at TheSandooqAPI.Services.FirebaseAuthService.VerifyIdTokenAsync(String idToken) in /home/ubuntu/TheSandooqAPI/Services/FirebaseAuthService.cs:line 29
+         at TheSandooqAPI.Controllers.AuthController.VerifyToken(FirebaseTokenRequest request) in /home/ubuntu/TheSandooqAPI/Controllers/AuthController.cs:line 40
